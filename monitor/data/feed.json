@@ -1,5 +1,24 @@
 [
   {
+    "id": "c91936ce",
+    "agency": "LaSalle Network",
+    "title": "Benefits Verification/Prior Auth Specialist",
+    "category": "Medical Records",
+    "maybeHybrid": false,
+    "byod": false,
+    "byodTier": "likely",
+    "equipment": [],
+    "pay": "$20–25/hr",
+    "payMin": 20,
+    "payMax": 25,
+    "employment": "Contract",
+    "location": "Remote",
+    "source": "RSS",
+    "url": "https://lasalleintel.com/jobs/benefits-verification-prior-auth-specialist-163518/",
+    "postedAt": "2026-11-11T19:13:59.000Z",
+    "firstSeen": "2026-11-29T21:03:41.312Z"
+  },
+  {
     "id": "5e8cfc74",
     "agency": "Thrivas",
     "title": "Customer Service Agent",
@@ -7989,25 +8008,6 @@
     "url": "https://greenkeyllc.com/job/260017/public-accounting-audit-and-tax-managers-2",
     "postedAt": "2026-11-12T09:00:33.000Z",
     "firstSeen": "2026-11-12T12:15:44.634Z"
-  },
-  {
-    "id": "44469cb0",
-    "agency": "LaSalle Network",
-    "title": "Benefits Verification/Prior Auth Specialist",
-    "category": "Medical Records",
-    "maybeHybrid": false,
-    "byod": false,
-    "byodTier": "likely",
-    "equipment": [],
-    "pay": "$20–25/hr",
-    "payMin": 20,
-    "payMax": 25,
-    "employment": "Contract",
-    "location": "Remote",
-    "source": "RSS",
-    "url": "https://www.thelasallenetwork.com/jobs/benefits-verification-prior-auth-specialist-163518/",
-    "postedAt": "2026-11-11T19:13:59.000Z",
-    "firstSeen": "2026-11-11T23:14:21.037Z"
   },
   {
     "id": "35c4895",
