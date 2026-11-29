@@ -1,5 +1,24 @@
 [
   {
+    "id": "5e8cfc74",
+    "agency": "Thrivas",
+    "title": "Customer Service Agent",
+    "category": "Customer Service",
+    "maybeHybrid": false,
+    "byod": false,
+    "byodTier": "",
+    "equipment": [],
+    "pay": "",
+    "payMin": null,
+    "payMax": null,
+    "employment": "",
+    "location": "Fort Lauderdale, FL · Remote",
+    "source": "Sitemap",
+    "url": "https://www.thrivas.com/job/customer-service-agent-70/",
+    "postedAt": null,
+    "firstSeen": "2026-11-29T12:50:25.880Z"
+  },
+  {
     "id": "1ad2eaaf",
     "agency": "Virtual Assist USA",
     "title": "How to Take a Vacation as a Business Owner",
@@ -8445,25 +8464,6 @@
     "url": "https://www.24seventalent.com/job/media-finance-support-specialist-517425/",
     "postedAt": "2026-10-28T19:11:14.000Z",
     "firstSeen": "2026-11-06T18:09:59.313Z"
-  },
-  {
-    "id": "5e8cf95c",
-    "agency": "Thrivas",
-    "title": "Customer Service Agent",
-    "category": "Customer Service",
-    "maybeHybrid": false,
-    "byod": false,
-    "byodTier": "",
-    "equipment": [],
-    "pay": "",
-    "payMin": null,
-    "payMax": null,
-    "employment": "",
-    "location": "Davie, FL · Remote",
-    "source": "Sitemap",
-    "url": "https://www.thrivas.com/job/customer-service-agent-69/",
-    "postedAt": null,
-    "firstSeen": "2026-11-06T11:15:13.689Z"
   },
   {
     "id": "e3450abf",
