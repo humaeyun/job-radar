@@ -1,5 +1,24 @@
 [
   {
+    "id": "1ad2eaaf",
+    "agency": "Virtual Assist USA",
+    "title": "How to Take a Vacation as a Business Owner",
+    "category": "Sales",
+    "maybeHybrid": false,
+    "byod": false,
+    "byodTier": "",
+    "equipment": [],
+    "pay": "",
+    "payMin": null,
+    "payMax": null,
+    "employment": "",
+    "location": "Remote",
+    "source": "RSS",
+    "url": "https://www.virtualassistusa.com/blog/how-to-take-a-vacation-as-a-business-owner/",
+    "postedAt": "2026-11-29T01:48:51.000Z",
+    "firstSeen": "2026-11-29T03:51:29.265Z"
+  },
+  {
     "id": "b7f8bb3b",
     "agency": "Thrivas",
     "title": "Customer Service Rep (Remote Optional)",
@@ -11393,25 +11412,6 @@
     "source": "RSS",
     "url": "https://www.24seventalent.com/job/loyalty-strategy-contract-516010/",
     "postedAt": "2026-09-28T18:28:55.000Z",
-    "firstSeen": "2026-09-28T19:55:46.825Z"
-  },
-  {
-    "id": "fc693264",
-    "agency": "CRG",
-    "title": "Customer Service Representative & Project Support",
-    "category": "Customer Service",
-    "maybeHybrid": false,
-    "byod": false,
-    "byodTier": "likely",
-    "equipment": [],
-    "pay": "$21/hr",
-    "payMin": 21,
-    "payMax": 21,
-    "employment": "Temp-to-hire",
-    "location": "Remote",
-    "source": "RSS",
-    "url": "https://jobs.getcrg.com/jobs/?post_type=job/16742",
-    "postedAt": "2026-09-28T13:44:15.000Z",
     "firstSeen": "2026-09-28T19:55:46.825Z"
   }
 ]
