@@ -1,5 +1,24 @@
 [
   {
+    "id": "c6c98726",
+    "agency": "Virtual Assist USA",
+    "title": "Virtual Assistant for Property Management: What to Hand Off",
+    "category": "Sales",
+    "maybeHybrid": false,
+    "byod": false,
+    "byodTier": "",
+    "equipment": [],
+    "pay": "",
+    "payMin": null,
+    "payMax": null,
+    "employment": "",
+    "location": "Remote",
+    "source": "RSS",
+    "url": "https://www.virtualassistusa.com/blog/virtual-assistant-for-property-management/",
+    "postedAt": "2026-12-02T01:58:36.000Z",
+    "firstSeen": "2026-12-02T17:09:45.248Z"
+  },
+  {
     "id": "fd2ed812",
     "agency": "Doherty Staffing Solutions",
     "title": "Medical Billing Collections Fully Remote",
@@ -11394,24 +11413,5 @@
     "url": "https://greenkeyllc.com/job/250392/controller-12",
     "postedAt": "2026-09-29T11:00:20.000Z",
     "firstSeen": "2026-09-29T12:06:49.518Z"
-  },
-  {
-    "id": "bbdbe21b",
-    "agency": "Insurance Relief",
-    "title": "Workers' Compensation Claims Examiner - Remote - Rocklin, CA job in Fresno, CALIFORNIA, US | Account Management / Customer Service jobs at Insurance Relief",
-    "category": "Customer Service",
-    "maybeHybrid": false,
-    "byod": false,
-    "byodTier": "",
-    "equipment": [],
-    "pay": "",
-    "payMin": null,
-    "payMax": null,
-    "employment": "",
-    "location": "Remote",
-    "source": "Sitemap",
-    "url": "https://jobs.insurance-relief.com/job/590362/Workers-Compensation-Claims-Examiner-Remote-Rocklin-CA",
-    "postedAt": null,
-    "firstSeen": "2026-09-29T05:56:54.889Z"
   }
 ]
