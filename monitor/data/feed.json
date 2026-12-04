@@ -1,5 +1,24 @@
 [
   {
+    "id": "d01640f2",
+    "agency": "The Jacobson Group",
+    "title": "Workers' Compensation Adjuster (Remote)",
+    "category": "Customer Service",
+    "maybeHybrid": false,
+    "byod": false,
+    "byodTier": "likely",
+    "equipment": [],
+    "pay": "$29/hr",
+    "payMin": 29,
+    "payMax": 29,
+    "employment": "Contract",
+    "location": "Michigan, Michigan · Remote",
+    "source": "Sitemap",
+    "url": "https://careers.jacobsononline.com/job/workers-compensation-adjuster-remote-claims-michiganwork-at-home-40031/135d84a8-ee7b-11f1-922c-0242db9b5dbc",
+    "postedAt": null,
+    "firstSeen": "2026-12-04T18:35:02.086Z"
+  },
+  {
     "id": "c3f994ac",
     "agency": "Helpmates Staffing",
     "title": "Remote Customer Service Representative Urgently hiring 100 remote 843875",
@@ -11394,24 +11413,5 @@
     "url": "https://greenkeyllc.com/job/250829/fund-accounting-supervisor-4",
     "postedAt": "2026-09-30T20:34:18.000Z",
     "firstSeen": "2026-09-30T22:45:12.925Z"
-  },
-  {
-    "id": "965f49bc",
-    "agency": "Green Key Resources",
-    "title": "Ai Trainer",
-    "category": "Data Entry",
-    "maybeHybrid": false,
-    "byod": false,
-    "byodTier": "",
-    "equipment": [],
-    "pay": "",
-    "payMin": null,
-    "payMax": null,
-    "employment": "",
-    "location": "Remote",
-    "source": "RSS",
-    "url": "https://greenkeyllc.com/job/250784/ai-trainer",
-    "postedAt": "2026-09-30T18:25:02.000Z",
-    "firstSeen": "2026-09-30T18:31:02.513Z"
   }
 ]
