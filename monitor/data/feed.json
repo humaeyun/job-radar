@@ -1,5 +1,24 @@
 [
   {
+    "id": "7069f100",
+    "agency": "Green Key Resources",
+    "title": "Call Center Representative",
+    "category": "Customer Service",
+    "maybeHybrid": false,
+    "byod": false,
+    "byodTier": "",
+    "equipment": [],
+    "pay": "",
+    "payMin": null,
+    "payMax": null,
+    "employment": "",
+    "location": "Remote",
+    "source": "RSS",
+    "url": "https://greenkeyllc.com/job/264638/call-center-representative-18",
+    "postedAt": "2026-12-06T20:29:37.000Z",
+    "firstSeen": "2026-12-06T23:29:51.093Z"
+  },
+  {
     "id": "73ee9549",
     "agency": "Teleperformance USA",
     "title": "Remote  Automotive Customer Service Representative",
@@ -11052,25 +11071,6 @@
     "url": "https://www.thelasallenetwork.com/jobs/technical-admin-163130/",
     "postedAt": "2026-10-06T21:16:17.000Z",
     "firstSeen": "2026-10-06T23:29:19.823Z"
-  },
-  {
-    "id": "24adb038",
-    "agency": "Green Key Resources",
-    "title": "Call Center Representative",
-    "category": "Customer Service",
-    "maybeHybrid": false,
-    "byod": false,
-    "byodTier": "likely",
-    "equipment": [],
-    "pay": "",
-    "payMin": null,
-    "payMax": null,
-    "employment": "Temp-to-hire",
-    "location": "Remote",
-    "source": "RSS",
-    "url": "https://greenkeyllc.com/job/251929/call-center-representative-11",
-    "postedAt": "2026-10-06T16:57:56.000Z",
-    "firstSeen": "2026-10-06T19:38:00.079Z"
   },
   {
     "id": "e8af3933",
