@@ -1,5 +1,24 @@
 [
   {
+    "id": "b886373a",
+    "agency": "Green Key Resources",
+    "title": "Litigation Legal Assistant",
+    "category": "Data Entry",
+    "maybeHybrid": true,
+    "byod": false,
+    "byodTier": "",
+    "equipment": [],
+    "pay": "",
+    "payMin": null,
+    "payMax": null,
+    "employment": "",
+    "location": "Remote",
+    "source": "RSS",
+    "url": "https://greenkeyllc.com/job/264689/litigation-legal-assistant-3",
+    "postedAt": "2026-12-07T00:01:04.000Z",
+    "firstSeen": "2026-12-07T04:28:04.223Z"
+  },
+  {
     "id": "7069f100",
     "agency": "Green Key Resources",
     "title": "Call Center Representative",
@@ -11392,25 +11411,6 @@
     "location": "Remote",
     "source": "Careers page",
     "url": "https://www.remx.com/jobs/detail/1297960/",
-    "postedAt": null,
-    "firstSeen": "2026-10-01T20:43:07.502Z"
-  },
-  {
-    "id": "992edf51",
-    "agency": "The Jacobson Group",
-    "title": "Workers Compensation Adjuster (medical only)",
-    "category": "Medical Records",
-    "maybeHybrid": false,
-    "byod": false,
-    "byodTier": "likely",
-    "equipment": [],
-    "pay": "$35–39/hr",
-    "payMin": 35,
-    "payMax": 39,
-    "employment": "Temporary",
-    "location": "Remote",
-    "source": "Sitemap",
-    "url": "https://careers.jacobsononline.com/job/workers-compensation-adjuster-medical-only-claims-west-virginiawork-at-home-39847/4a68ec60-bcec-11f1-b265-024201c20d84",
     "postedAt": null,
     "firstSeen": "2026-10-01T20:43:07.502Z"
   }
