@@ -1,5 +1,24 @@
 [
   {
+    "id": "f7f2f7d8",
+    "agency": "LaSalle Network",
+    "title": "Senior Account Executive &#8211; Technology Workforce Solutions",
+    "category": "Medical Records",
+    "maybeHybrid": true,
+    "byod": false,
+    "byodTier": "",
+    "equipment": [],
+    "pay": "",
+    "payMin": null,
+    "payMax": null,
+    "employment": "",
+    "location": "Remote",
+    "source": "RSS",
+    "url": "https://lasalleintel.com/jobs/senior-account-executive-technology-workforce-solutions-163884/",
+    "postedAt": "2026-12-16T19:10:26.000Z",
+    "firstSeen": "2026-12-17T15:55:49.627Z"
+  },
+  {
     "id": "5e8cfc95",
     "agency": "Thrivas",
     "title": "Customer Service Agent",
@@ -11402,24 +11421,5 @@
     "url": "https://greenkeyllc.com/job/253006/accounts-payable-administrator-3",
     "postedAt": "2026-10-11T11:00:45.000Z",
     "firstSeen": "2026-10-11T13:12:04.902Z"
-  },
-  {
-    "id": "65ab7ece",
-    "agency": "RemX",
-    "title": "Healthcare Support Specialist (Remote)- $19/hr.",
-    "category": "Customer Service",
-    "maybeHybrid": false,
-    "byod": false,
-    "byodTier": "",
-    "equipment": [],
-    "pay": "$19/hr",
-    "payMin": 19,
-    "payMax": 19,
-    "employment": "",
-    "location": "Remote",
-    "source": "Careers page",
-    "url": "https://www.remx.com/jobs/detail/1298645/",
-    "postedAt": null,
-    "firstSeen": "2026-10-11T00:07:06.449Z"
   }
 ]
