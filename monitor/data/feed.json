@@ -1,5 +1,24 @@
 [
   {
+    "id": "5e8cfc95",
+    "agency": "Thrivas",
+    "title": "Customer Service Agent",
+    "category": "Customer Service",
+    "maybeHybrid": false,
+    "byod": false,
+    "byodTier": "",
+    "equipment": [],
+    "pay": "",
+    "payMin": null,
+    "payMax": null,
+    "employment": "",
+    "location": "Fort Lauderdale, FL · Remote",
+    "source": "Sitemap",
+    "url": "https://www.thrivas.com/job/customer-service-agent-71/",
+    "postedAt": null,
+    "firstSeen": "2026-12-17T09:12:49.936Z"
+  },
+  {
     "id": "e29af1e2",
     "agency": "LaSalle Network",
     "title": "Territory Sales Manager (Northern Ohio)",
@@ -5315,25 +5334,6 @@
     "url": "https://lasalleintel.com/jobs/benefits-verification-prior-auth-specialist-163518/",
     "postedAt": "2026-11-11T19:13:59.000Z",
     "firstSeen": "2026-11-29T21:03:41.312Z"
-  },
-  {
-    "id": "5e8cfc74",
-    "agency": "Thrivas",
-    "title": "Customer Service Agent",
-    "category": "Customer Service",
-    "maybeHybrid": false,
-    "byod": false,
-    "byodTier": "",
-    "equipment": [],
-    "pay": "",
-    "payMin": null,
-    "payMax": null,
-    "employment": "",
-    "location": "Fort Lauderdale, FL · Remote",
-    "source": "Sitemap",
-    "url": "https://www.thrivas.com/job/customer-service-agent-70/",
-    "postedAt": null,
-    "firstSeen": "2026-11-29T12:50:25.880Z"
   },
   {
     "id": "1ad2eaaf",
