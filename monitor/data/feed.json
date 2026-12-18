@@ -1,5 +1,24 @@
 [
   {
+    "id": "1f7d1c53",
+    "agency": "Thrivas",
+    "title": "Help Desk Technician (Remote)",
+    "category": "Customer Service",
+    "maybeHybrid": false,
+    "byod": false,
+    "byodTier": "",
+    "equipment": [],
+    "pay": "",
+    "payMin": null,
+    "payMax": null,
+    "employment": "",
+    "location": "Altamonte Springs, FL · Remote",
+    "source": "Sitemap",
+    "url": "https://www.thrivas.com/job/help-desk-technician-remote-71/",
+    "postedAt": null,
+    "firstSeen": "2026-12-18T09:57:37.281Z"
+  },
+  {
     "id": "3ce341dd",
     "agency": "Green Key Resources",
     "title": "Talent Acquisition Coordinator",
@@ -8624,25 +8643,6 @@
     "url": "https://lasalleintel.com/jobs/orthopedic-pro-fee-coder-163475/",
     "postedAt": "2026-11-25T20:18:35.000Z",
     "firstSeen": "2026-11-25T23:25:37.879Z"
-  },
-  {
-    "id": "1f7d1c32",
-    "agency": "Thrivas",
-    "title": "Help Desk Technician (Remote)",
-    "category": "Customer Service",
-    "maybeHybrid": false,
-    "byod": false,
-    "byodTier": "",
-    "equipment": [],
-    "pay": "",
-    "payMin": null,
-    "payMax": null,
-    "employment": "",
-    "location": "Hollywood, FL · Remote",
-    "source": "Sitemap",
-    "url": "https://www.thrivas.com/job/help-desk-technician-remote-70/",
-    "postedAt": null,
-    "firstSeen": "2026-11-25T14:43:56.009Z"
   },
   {
     "id": "d5577133",
