@@ -1,5 +1,24 @@
 [
   {
+    "id": "3ce341dd",
+    "agency": "Green Key Resources",
+    "title": "Talent Acquisition Coordinator",
+    "category": "Customer Service",
+    "maybeHybrid": false,
+    "byod": false,
+    "byodTier": "likely",
+    "equipment": [],
+    "pay": "",
+    "payMin": null,
+    "payMax": null,
+    "employment": "Temporary",
+    "location": "Remote",
+    "source": "RSS",
+    "url": "https://greenkeyllc.com/job/266876/talent-acquisition-coordinator-2",
+    "postedAt": "2026-12-18T01:30:37.000Z",
+    "firstSeen": "2026-12-18T03:29:16.954Z"
+  },
+  {
     "id": "7b54b6ca",
     "agency": "CRG",
     "title": "Accounts Payable Accountant",
@@ -9142,25 +9161,6 @@
     "url": "https://careers.astoncarter.com/us/en/job/JP-006432501/Remote-HR-Support-Specialist",
     "postedAt": null,
     "firstSeen": "2026-11-19T22:31:14.939Z"
-  },
-  {
-    "id": "c2af3633",
-    "agency": "Green Key Resources",
-    "title": "Talent Acquisition Coordinator",
-    "category": "Customer Service",
-    "maybeHybrid": false,
-    "byod": false,
-    "byodTier": "likely",
-    "equipment": [],
-    "pay": "",
-    "payMin": null,
-    "payMax": null,
-    "employment": "Temporary",
-    "location": "Remote",
-    "source": "RSS",
-    "url": "https://greenkeyllc.com/job/261429/talent-acquisition-coordinator",
-    "postedAt": "2026-11-18T22:54:06.000Z",
-    "firstSeen": "2026-11-18T23:44:55.041Z"
   },
   {
     "id": "285f27c8",
