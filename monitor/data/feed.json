@@ -1,5 +1,24 @@
 [
   {
+    "id": "3d94fa7c",
+    "agency": "LaSalle Network",
+    "title": "Systems Analyst",
+    "category": "Customer Service",
+    "maybeHybrid": false,
+    "byod": false,
+    "byodTier": "",
+    "equipment": [],
+    "pay": "",
+    "payMin": null,
+    "payMax": null,
+    "employment": "",
+    "location": "Remote",
+    "source": "RSS",
+    "url": "https://lasalleintel.com/jobs/systems-analyst-163905/",
+    "postedAt": "2026-12-18T19:16:50.000Z",
+    "firstSeen": "2026-12-21T23:11:43.344Z"
+  },
+  {
     "id": "2fa5695f",
     "agency": "Job Starts Here",
     "title": "Data Entry / Customer Services",
@@ -11403,24 +11422,5 @@
     "url": "https://www.remx.com/jobs/detail/1298822/",
     "postedAt": null,
     "firstSeen": "2026-10-14T02:02:13.484Z"
-  },
-  {
-    "id": "abfa79c6",
-    "agency": "RemX",
-    "title": "$16/HR REMOTE Medical Customer Service Specialist | Weekly Pay+Equipment | TEXAS",
-    "category": "Customer Service",
-    "maybeHybrid": false,
-    "byod": false,
-    "byodTier": "likely",
-    "equipment": [],
-    "pay": "$16/hr",
-    "payMin": 16,
-    "payMax": 16,
-    "employment": "",
-    "location": "Remote",
-    "source": "Careers page",
-    "url": "https://www.remx.com/jobs/detail/1298689/",
-    "postedAt": null,
-    "firstSeen": "2026-10-13T23:21:14.197Z"
   }
 ]
