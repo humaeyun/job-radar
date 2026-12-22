@@ -1,5 +1,24 @@
 [
   {
+    "id": "e053ea57",
+    "agency": "Dawson",
+    "title": "Customer Service Representative",
+    "category": "Customer Service",
+    "maybeHybrid": false,
+    "byod": false,
+    "byodTier": "likely",
+    "equipment": [],
+    "pay": "$14.5–15.5/hr",
+    "payMin": 14.5,
+    "payMax": 15.5,
+    "employment": "Contract",
+    "location": "Remote",
+    "source": "Avionté",
+    "url": "https://jobs.dawsoncareers.com/job-board/bVmuytm6pno",
+    "postedAt": "2026-12-22T22:37:11.0949729Z",
+    "firstSeen": "2026-12-22T23:37:40.129Z"
+  },
+  {
     "id": "2f05993b",
     "agency": "24 Seven Talent",
     "title": "Remote Product Designer",
@@ -9501,25 +9520,6 @@
     "url": "https://www.virtualassistusa.com/blog/small-business-tech-stack/",
     "postedAt": "2026-11-15T14:06:27.000Z",
     "firstSeen": "2026-11-15T14:53:25.794Z"
-  },
-  {
-    "id": "2a12ecbd",
-    "agency": "Dawson",
-    "title": "Customer Service Representative",
-    "category": "Customer Service",
-    "maybeHybrid": false,
-    "byod": false,
-    "byodTier": "likely",
-    "equipment": [],
-    "pay": "$14.5–15.5/hr",
-    "payMin": 14.5,
-    "payMax": 15.5,
-    "employment": "Contract",
-    "location": "Remote",
-    "source": "Avionté",
-    "url": "https://jobs.dawsoncareers.com/job-board/9QicFFfDcmA",
-    "postedAt": "2026-11-13T20:25:49.669348Z",
-    "firstSeen": "2026-11-13T22:19:00.964Z"
   },
   {
     "id": "da005c9f",
