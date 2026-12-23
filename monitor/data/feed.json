@@ -1,5 +1,24 @@
 [
   {
+    "id": "75af58f7",
+    "agency": "Green Key Resources",
+    "title": "Information Technology Support",
+    "category": "Customer Service",
+    "maybeHybrid": true,
+    "byod": false,
+    "byodTier": "",
+    "equipment": [],
+    "pay": "",
+    "payMin": null,
+    "payMax": null,
+    "employment": "",
+    "location": "Remote",
+    "source": "RSS",
+    "url": "https://greenkeyllc.com/job/267869/information-technology-support-5",
+    "postedAt": "2026-12-23T00:11:18.000Z",
+    "firstSeen": "2026-12-23T04:17:24.188Z"
+  },
+  {
     "id": "e053ea57",
     "agency": "Dawson",
     "title": "Customer Service Representative",
@@ -11401,25 +11420,6 @@
     "location": "Remote",
     "source": "Careers page",
     "url": "https://www.remx.com/jobs/detail/1298834/",
-    "postedAt": null,
-    "firstSeen": "2026-10-14T13:13:29.658Z"
-  },
-  {
-    "id": "ac84ee2a",
-    "agency": "RemX",
-    "title": "$17/hr Remote Medical Insurance Verification Specialist",
-    "category": "Medical Records",
-    "maybeHybrid": false,
-    "byod": false,
-    "byodTier": "likely",
-    "equipment": [],
-    "pay": "$17/hr",
-    "payMin": 17,
-    "payMax": 17,
-    "employment": "",
-    "location": "Remote",
-    "source": "Careers page",
-    "url": "https://www.remx.com/jobs/detail/1298832/",
     "postedAt": null,
     "firstSeen": "2026-10-14T13:13:29.658Z"
   }
