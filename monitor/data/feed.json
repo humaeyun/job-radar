@@ -1,5 +1,24 @@
 [
   {
+    "id": "fe330618",
+    "agency": "Green Key Resources",
+    "title": "Call Center Representative",
+    "category": "Customer Service",
+    "maybeHybrid": false,
+    "byod": false,
+    "byodTier": "",
+    "equipment": [],
+    "pay": "",
+    "payMin": null,
+    "payMax": null,
+    "employment": "",
+    "location": "Remote",
+    "source": "RSS",
+    "url": "https://greenkeyllc.com/job/268107/call-center-representative-15",
+    "postedAt": "2026-12-24T19:00:21.000Z",
+    "firstSeen": "2026-12-24T22:23:44.830Z"
+  },
+  {
     "id": "eed0bf28",
     "agency": "Thrivas",
     "title": "Part Time Data Entry Clerk (Remote)",
@@ -8261,25 +8280,6 @@
     "url": "https://greenkeyllc.com/job/264689/litigation-legal-assistant-3",
     "postedAt": "2026-12-07T00:01:04.000Z",
     "firstSeen": "2026-12-07T04:28:04.223Z"
-  },
-  {
-    "id": "7069f100",
-    "agency": "Green Key Resources",
-    "title": "Call Center Representative",
-    "category": "Customer Service",
-    "maybeHybrid": false,
-    "byod": false,
-    "byodTier": "",
-    "equipment": [],
-    "pay": "",
-    "payMin": null,
-    "payMax": null,
-    "employment": "",
-    "location": "Remote",
-    "source": "RSS",
-    "url": "https://greenkeyllc.com/job/264638/call-center-representative-18",
-    "postedAt": "2026-12-06T20:29:37.000Z",
-    "firstSeen": "2026-12-06T23:29:51.093Z"
   },
   {
     "id": "19e09782",
