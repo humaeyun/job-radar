@@ -1,5 +1,24 @@
 [
   {
+    "id": "e5429825",
+    "agency": "Aston Carter",
+    "title": "Remote Customer Service Agent",
+    "category": "Customer Service",
+    "maybeHybrid": false,
+    "byod": false,
+    "byodTier": "",
+    "equipment": [],
+    "pay": "",
+    "payMin": null,
+    "payMax": null,
+    "employment": "",
+    "location": "Las Vegas, Nevada",
+    "source": "Sitemap",
+    "url": "https://careers.astoncarter.com/us/en/job/JP-006481298/Remote-Customer-Service-Agent",
+    "postedAt": null,
+    "firstSeen": "2026-12-25T16:58:06.323Z"
+  },
+  {
     "id": "fe330618",
     "agency": "Green Key Resources",
     "title": "Call Center Representative",
@@ -11402,25 +11421,6 @@
     "source": "RSS",
     "url": "https://www.24seventalent.com/job/senior-marketing-manager-516834/",
     "postedAt": "2026-10-14T21:16:07.000Z",
-    "firstSeen": "2026-10-14T21:50:56.918Z"
-  },
-  {
-    "id": "af61e1e0",
-    "agency": "Wahve",
-    "title": "Commercial Lines Customer Service Rep CSR REMOTE",
-    "category": "Customer Service",
-    "maybeHybrid": false,
-    "byod": false,
-    "byodTier": "",
-    "equipment": [],
-    "pay": "",
-    "payMin": null,
-    "payMax": null,
-    "employment": "",
-    "location": "Dayton Ohio",
-    "source": "Haley",
-    "url": "https://jobs.wahve.com/jb/Commercial-Lines-Customer-Service-Rep-CSR-REMOTE-Jobs-in-Dayton-Ohio/14360793",
-    "postedAt": null,
     "firstSeen": "2026-10-14T21:50:56.918Z"
   }
 ]
