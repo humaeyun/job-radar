@@ -1,5 +1,24 @@
 [
   {
+    "id": "e4ba8039",
+    "agency": "Green Key Resources",
+    "title": "Network Engineer",
+    "category": "Customer Service",
+    "maybeHybrid": true,
+    "byod": false,
+    "byodTier": "",
+    "equipment": [],
+    "pay": "",
+    "payMin": null,
+    "payMax": null,
+    "employment": "",
+    "location": "Remote",
+    "source": "RSS",
+    "url": "https://greenkeyllc.com/job/268441/network-engineer-10",
+    "postedAt": "2026-12-27T00:01:42.000Z",
+    "firstSeen": "2026-12-27T02:41:53.542Z"
+  },
+  {
     "id": "3277f91a",
     "agency": "Thrivas",
     "title": "Remote Customer Service Representative (Financial Services)",
@@ -8890,25 +8909,6 @@
     "url": "https://lasalleintel.com/jobs/outside-sales-representative-163343/",
     "postedAt": "2026-11-09T17:52:03.000Z",
     "firstSeen": "2026-11-28T01:44:16.051Z"
-  },
-  {
-    "id": "75656653",
-    "agency": "Green Key Resources",
-    "title": "Network Engineer",
-    "category": "Customer Service",
-    "maybeHybrid": true,
-    "byod": false,
-    "byodTier": "",
-    "equipment": [],
-    "pay": "",
-    "payMin": null,
-    "payMax": null,
-    "employment": "",
-    "location": "Remote",
-    "source": "RSS",
-    "url": "https://greenkeyllc.com/job/262959/network-engineer",
-    "postedAt": "2026-11-27T09:00:43.000Z",
-    "firstSeen": "2026-11-27T18:36:34.124Z"
   },
   {
     "id": "726412e5",
