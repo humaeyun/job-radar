@@ -1,5 +1,24 @@
 [
   {
+    "id": "602fb94c",
+    "agency": "Thrivas",
+    "title": "Remote Customer Service Representative (Cosmetics Company)",
+    "category": "Customer Service",
+    "maybeHybrid": false,
+    "byod": false,
+    "byodTier": "",
+    "equipment": [],
+    "pay": "",
+    "payMin": null,
+    "payMax": null,
+    "employment": "",
+    "location": "Clearwater, FL · Remote",
+    "source": "Sitemap",
+    "url": "https://www.thrivas.com/job/remote-customer-service-representative-cosmetics-company-72/",
+    "postedAt": null,
+    "firstSeen": "2026-12-29T10:18:05.533Z"
+  },
+  {
     "id": "5d63e87b",
     "agency": "RemX",
     "title": "B2B Remote Call Center Representative",
@@ -8319,25 +8338,6 @@
     "source": "RSS",
     "url": "https://greenkeyllc.com/job/264932/benefits-administrator",
     "postedAt": "2026-12-08T14:23:39.000Z",
-    "firstSeen": "2026-12-08T16:07:43.001Z"
-  },
-  {
-    "id": "602fb92b",
-    "agency": "Thrivas",
-    "title": "Remote Customer Service Representative (Cosmetics Company)",
-    "category": "Customer Service",
-    "maybeHybrid": false,
-    "byod": false,
-    "byodTier": "",
-    "equipment": [],
-    "pay": "",
-    "payMin": null,
-    "payMax": null,
-    "employment": "",
-    "location": "Orlando, FL · Remote",
-    "source": "Sitemap",
-    "url": "https://www.thrivas.com/job/remote-customer-service-representative-cosmetics-company-71/",
-    "postedAt": null,
     "firstSeen": "2026-12-08T16:07:43.001Z"
   },
   {
