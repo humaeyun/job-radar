@@ -1,5 +1,26 @@
 [
   {
+    "id": "97a1edbe",
+    "agency": "Green Key Resources",
+    "title": "Help Desk Technician",
+    "category": "Customer Service",
+    "maybeHybrid": true,
+    "byod": false,
+    "byodTier": "maybe",
+    "equipment": [
+      "Windows 10/11"
+    ],
+    "pay": "",
+    "payMin": null,
+    "payMax": null,
+    "employment": "",
+    "location": "Remote",
+    "source": "RSS",
+    "url": "https://greenkeyllc.com/job/269274/help-desk-technician-6",
+    "postedAt": "2026-12-30T01:00:32.000Z",
+    "firstSeen": "2026-12-30T04:26:56.863Z"
+  },
+  {
     "id": "602fb94c",
     "agency": "Thrivas",
     "title": "Remote Customer Service Representative (Cosmetics Company)",
@@ -11403,25 +11424,6 @@
     "location": "Remote",
     "source": "Careers page",
     "url": "https://www.remx.com/jobs/detail/1298913/",
-    "postedAt": null,
-    "firstSeen": "2026-10-15T00:12:59.019Z"
-  },
-  {
-    "id": "272870f8",
-    "agency": "RemX",
-    "title": "$16/hr. Remote Customer Service Specialists (Healthcare)",
-    "category": "Customer Service",
-    "maybeHybrid": false,
-    "byod": false,
-    "byodTier": "likely",
-    "equipment": [],
-    "pay": "$16/hr",
-    "payMin": 16,
-    "payMax": 16,
-    "employment": "",
-    "location": "Remote",
-    "source": "Careers page",
-    "url": "https://www.remx.com/jobs/detail/1298808/",
     "postedAt": null,
     "firstSeen": "2026-10-15T00:12:59.019Z"
   }
